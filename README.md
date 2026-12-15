@@ -2,7 +2,7 @@
 
 An open directory of startups and companies profiled by Art of the Startup. Each entry links to a full written profile rather than a database stub.
 
-**42 entries · updated 2026-12-07** · Browsable version: **[https://artofthestart.github.io/startup-directory/](https://artofthestart.github.io/startup-directory/)**
+**42 entries · updated 2026-12-15** · Browsable version: **[https://artofthestart.github.io/startup-directory/](https://artofthestart.github.io/startup-directory/)**
 
 > Written company profiles covering what each one does, where it is based, and how it got started.
 
@@ -92,7 +92,7 @@ not placement in this list or a position in the ordering.
 
 | Company | What it does | Based in | Website |
 |---|---|---|---|
-| **[Faranak Executive Coaching](https://artofthestart.com/business/faranak-firozan-executive-coaching/)** | Holistic life and executive coaching for Silicon Valley professionals | Santa Clara, CA | [faranak-firozan-coaching.webflow.io](https://faranak-firozan-coaching.webflow.io/) |
+| **[Floot](https://artofthestart.com/business/floot/)** | Build and host real apps from inside Claude, ChatGPT, and Cursor | San Francisco, CA | [floot.com](https://floot.com/) |
 
 ### G
 
@@ -208,8 +208,8 @@ to Art of the Startup is all we ask.
 
 ## Other lists from Art of the Startup
 
-- [AI Tools Directory](https://github.com/artofthestart/ai-tools-directory) — 26 entries
-- [Founder & Operator Profiles](https://github.com/artofthestart/founder-profiles) — 34 entries
+- [AI Tools Directory](https://github.com/artofthestart/ai-tools-directory) — 27 entries
+- [Founder & Operator Profiles](https://github.com/artofthestart/founder-profiles) — 33 entries
 
 ## Corrections
 
