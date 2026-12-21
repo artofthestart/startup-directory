@@ -3,8 +3,8 @@
   "description": "Written company profiles covering what each one does, where it is based, and how it got started.",
   "source": "https://artofthestart.com",
   "licence": "CC-BY-4.0",
-  "updated": "2026-12-15",
-  "count": 42,
+  "updated": "2026-12-21",
+  "count": 43,
   "entries": [
     {
       "name": "4D Sight",
@@ -278,6 +278,13 @@
       "category": "Other",
       "website": "https://surferseo.com/",
       "profile": "https://artofthestart.com/business/surfer-seo/"
+    },
+    {
+      "name": "Tellus",
+      "description": "Real estate fintech that pairs a landlord app with savings accounts, including an FDIC-insured deposit account",
+      "category": "Fintech",
+      "website": "https://www.tellusapp.com",
+      "profile": "https://artofthestart.com/business/tellus/"
     },
     {
       "name": "Upscale AI",

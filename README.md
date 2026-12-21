@@ -2,7 +2,7 @@
 
 An open directory of startups and companies profiled by Art of the Startup. Each entry links to a full written profile rather than a database stub.
 
-**42 entries · updated 2026-12-15** · Browsable version: **[https://artofthestart.github.io/startup-directory/](https://artofthestart.github.io/startup-directory/)**
+**43 entries · updated 2026-12-21** · Browsable version: **[https://artofthestart.github.io/startup-directory/](https://artofthestart.github.io/startup-directory/)**
 
 > Written company profiles covering what each one does, where it is based, and how it got started.
 
@@ -35,6 +35,7 @@ not placement in this list or a position in the ordering.
 - [P](#p) (3)
 - [R](#r) (2)
 - [S](#s) (6)
+- [T](#t) (1)
 - [U](#u) (1)
 - [V](#v) (1)
 - [Z](#z) (1)
@@ -170,6 +171,12 @@ not placement in this list or a position in the ordering.
 | **[Studio MKBHD](https://artofthestart.com/business/studio-mkbhd/)** | The studio behind the MKBHD technology-review brand | New Jersey | [mkbhd.com](https://mkbhd.com/) |
 | **[Surfer SEO](https://artofthestart.com/business/surfer-seo/)** | Content optimization and on-page SEO platform | Wroclaw | [surferseo.com](https://surferseo.com/) |
 
+### T
+
+| Company | What it does | Based in | Website |
+|---|---|---|---|
+| **[Tellus](https://artofthestart.com/business/tellus/)** | Real estate fintech that pairs a landlord app with savings accounts, including an FDIC-insured deposit account | Mountain View, CA | [tellusapp.com](https://www.tellusapp.com) |
+
 ### U
 
 | Company | What it does | Based in | Website |
@@ -209,7 +216,7 @@ to Art of the Startup is all we ask.
 ## Other lists from Art of the Startup
 
 - [AI Tools Directory](https://github.com/artofthestart/ai-tools-directory) — 27 entries
-- [Founder & Operator Profiles](https://github.com/artofthestart/founder-profiles) — 33 entries
+- [Founder & Operator Profiles](https://github.com/artofthestart/founder-profiles) — 39 entries
 
 ## Corrections
 
