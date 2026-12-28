@@ -2,7 +2,7 @@
 
 An open directory of startups and companies profiled by Art of the Startup. Each entry links to a full written profile rather than a database stub.
 
-**43 entries · updated 2026-12-21** · Browsable version: **[https://artofthestart.github.io/startup-directory/](https://artofthestart.github.io/startup-directory/)**
+**43 entries · updated 2026-12-28** · Browsable version: **[https://artofthestart.github.io/startup-directory/](https://artofthestart.github.io/startup-directory/)**
 
 > Written company profiles covering what each one does, where it is based, and how it got started.
 
